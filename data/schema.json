@@ -1,0 +1,42 @@
+{
+  "repo": "bluesky-ai-posts-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "bluesky_ai_posts.parquet",
+      "rows": 174536,
+      "bytes": 12880674,
+      "columns": [
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "disclosure",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "likes",
+          "type": "BIGINT"
+        },
+        {
+          "column": "reactions",
+          "type": "VARCHAR[]"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
